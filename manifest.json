@@ -1,0 +1,7 @@
+{
+  "type": "preload-native",
+  "name": "Swap Hands",
+  "author": "Me",
+  "version": "1.0.0",
+  "entry": "libswap_hands.so"
+}
